@@ -1,0 +1,20 @@
+{
+  "name": "lucidlog",
+  "package": "lucidlog",
+  "version": "1.0.0",
+  "title": "مكتبة lucidlog للغة APL",
+  "description": "مكتبة lucidlog للغة APL. كلمات عربية للغة APL تلف حزمة lucidlog.",
+  "entry": "lucidlog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lucidlog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lucidlog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lucidlog"
+}
