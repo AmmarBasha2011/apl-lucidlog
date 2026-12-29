@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة lucidlog للغة APL
 
 مكتبة lucidlog للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lucidlog`.
